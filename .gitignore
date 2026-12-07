@@ -1,0 +1,8 @@
+# Ignore all executable files
+*.exe
+
+# Ignore object files
+*.o
+
+# Ignore debugging files
+*.out
