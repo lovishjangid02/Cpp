@@ -26,14 +26,18 @@ int main()
 
 catch(const char* msg)
 {
-    cout<<"Exception occurred: "<<msg<<endl;
+    cout<<"this is your first error: "<<msg<<endl;
 }
 catch(int b)
 {
-    cout<<"Exception occurred: Division by zero is not allowed."<<endl;
+    cout<<"this is your second error."<<endl;
     
 }
+catch(...)
+{
+    cout<<"Exception occurred: An unknown error occurred."<<endl;
 
+}
 }
 // #include <iostream>
 // using namespace std;
